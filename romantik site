@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<title>K + ?</title>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+<style>
+.heart {
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    background: rgba(255,0,100,0.3);
+    transform: rotate(-45deg);
+    animation: floatUp linear infinite;
+    z-index: 1;
+}
+
+.heart::before,
+.heart::after {
+    content: "";
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    background: rgba(255,0,100,0.3);
+    border-radius: 50%;
+}
+
+.heart::before {
+    top: -10px;
+    left: 0;
+}
+
+.heart::after {
+    left: 10px;
+    top: 0;
+}
+
+/* Kalpler yukarı doğru hareket */
+@keyframes floatUp {
+    0% {transform: translateY(0) rotate(0deg); opacity:0;}
+    10% {opacity:1;}
+    100% {transform: translateY(-450px) rotate(360deg); opacity:0;}
+}
+
+.heart {
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    background: rgba(255,0,100,0.3); /* daha şeffaf */
+    transform: rotate(-45deg);
+    animation: floatUp linear infinite;
+    z-index: 1;
+}
+
+.heart::before,
+.heart::after {
+    content: "";
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    background: rgba(255,0,100,0.3);
+    border-radius: 50%;
+}
+
+.heart::before {
+    top: -10px;
+    left: 0;
+}
+
+.heart::after {
+    left: 10px;
+    top: 0;
+}
+
+/* Kalpler yukarı doğru hareket */
+@keyframes floatUp {
+    0% {transform: translateY(0) rotate(0deg); opacity:0;}
+    10% {opacity:1;}
+    100% {transform: translateY(-450px) rotate(360deg); opacity:0;}
+}
+
+/* 💖 Kalpler */
+.heart {
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    background: rgba(255,0,100,0.4); /* şeffaflık artırıldı */
+    transform: rotate(-45deg);
+    animation: floatUp linear infinite;
+    opacity: 0.6;
+    z-index: 1;
+}
+
+.heart::before,
+.heart::after {
+    content: "";
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    background: rgba(255,0,100,0.4); /* şeffaflık artırıldı */
+    border-radius: 50%;
+}
+
+.heart::before {
+    top: -10px;
+    left: 0;
+}
+
+.heart::after {
+    left: 10px;
+    top: 0;
+}
+
+@keyframes floatUp {
+    0% {transform: translateY(0) rotate(0deg); opacity:0;}
+    10% {opacity:1;}
+    100% {transform: translateY(-600px) rotate(360deg); opacity:0;}
+}
+
+body {
+    margin:0;
+    padding:0;
+    width:100vw;
+    height:100vh;
+    background: radial-gradient(circle at center, #111 0%, #000 65%);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    overflow:hidden;
+    position: relative;
+    font-family: 'Great Vibes', cursive;
+}
+
+/* 💌 Yazı */
+.title {
+    position: absolute;
+    top: 40px;
+    font-size: 60px;
+    color: #ffd6e7;
+    text-shadow: 0 0 25px rgba(255,150,200,0.7);
+    opacity: 1;
+    transition: opacity 1.8s ease, transform 1.8s ease, text-shadow 1.8s ease;
+}
+
+/* 🌹 Buket */
+.bouquet {
+    position: absolute;
+    bottom: 40px;
+    width: 320px; /* büyütüldü */
+    animation: bouquetEntrance 4.5s cubic-bezier(.25,.8,.25,1) forwards;
+    transform-origin: bottom center;
+}
+
+.bouquet img {
+    width: 100%;
+    display: block;
+    filter: drop-shadow(0 25px 40px rgba(255,160,200,0.35));
+}
+
+/* Buket animasyonu daha gerçekçi */
+@keyframes bouquetEntrance {
+    0% {
+        transform: scaleY(0.5) scaleX(0.7) rotate(-5deg);
+        opacity: 0;
+        filter: blur(14px) brightness(0.6);
+    }
+    30% {
+        transform: scaleY(0.9) scaleX(0.95) rotate(2deg);
+        opacity: 1;
+        filter: blur(6px) brightness(0.85);
+    }
+    60% {
+        transform: scaleY(1.05) scaleX(1.02) rotate(-2deg);
+        filter: blur(2px) brightness(1);
+    }
+    100% {
+        transform: scale(1) rotate(0);
+        filter: blur(0);
+    }
+}
+
+/* 💖 Kalpler */
+.heart {
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    background: red;
+    transform: rotate(-45deg);
+    animation: floatUp 6s linear infinite;
+    opacity: 0.8;
+}
+
+.heart::before,
+.heart::after {
+    content: "";
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    background: red;
+    border-radius: 50%;
+}
+
+.heart::before {
+    top: -10px;
+    left: 0;
+}
+
+.heart::after {
+    left: 10px;
+    top: 0;
+}
+
+@keyframes floatUp {
+    0% {transform: translateY(0) rotate(0deg); opacity:0;}
+    10% {opacity:1;}
+    100% {transform: translateY(-600px) rotate(360deg); opacity:0;}
+}
+</style>
+</head>
+<body>
+
+<!-- 💌 Yazı -->
+<div class="title" id="loveText">S + T</div>
+
+<!-- 🌹 Buket -->
+<div class="bouquet">
+    <img src="buket.png" alt="Çiçek Buketi">
+</div>
+
+<script>
+function createHeart() {
+    const heart = document.createElement('div');
+    heart.className = 'heart';
+    
+    const bouquet = document.querySelector('.bouquet');
+    const bouquetRect = bouquet.getBoundingClientRect();
+    const title = document.getElementById("loveText");
+    const titleRect = title.getBoundingClientRect();
+    
+    let left;
+    let tries = 0;
+
+    // Kalplerin buket ve yazının üstünden geçmemesi
+    do {
+        // Buketin sağ ve solundan biraz dışa taşacak şekilde rasgele konum
+        left = bouquetRect.left - 50 + Math.random() * (bouquetRect.width + 100);
+        tries++;
+        if(tries > 50) break;
+    } while(left > titleRect.left - 50 && left < titleRect.right + 50);
+    
+    heart.style.left = left + 'px';
+    
+    // Yukarı çıkış süresi
+    const duration = 6 + Math.random() * 3;
+    heart.style.animationDuration = duration + 's';
+    
+    // Daha şeffaf
+    heart.style.opacity = Math.random() * 0.25 + 0.2; // 0.2 - 0.45 arası
+    
+    // Başlangıç pozisyonu ekranın en altına yakın
+    heart.style.bottom = '10px';
+    
+    document.body.appendChild(heart);
+    
+    setTimeout(() => heart.remove(), duration * 1000);
+}
+
+// Kalp üretme süresi artırıldı → daha az kalp
+setInterval(createHeart, 600); // her 0.6 saniye yeni kalp
+
+function createHeart() {
+    const heart = document.createElement('div');
+    heart.className = 'heart';
+    
+    const title = document.getElementById("loveText");
+    const titleRect = title.getBoundingClientRect();
+    const bouquet = document.querySelector('.bouquet');
+    const bouquetRect = bouquet.getBoundingClientRect();
+
+    let left;
+    let tries = 0;
+
+    // Kalplerin yazı ve buket üstünden geçmemesi
+    do {
+        left = Math.random() * window.innerWidth;
+        tries++;
+        if(tries > 50) break; // sonsuz döngüden kaçın
+    } while(
+        (left > titleRect.left - 50 && left < titleRect.right + 50) || 
+        (left > bouquetRect.left - 50 && left < bouquetRect.right + 50)
+    );
+    
+    heart.style.left = left + 'px';
+    
+    // Yukarı çıkış süresi
+    const duration = 6 + Math.random() * 3;
+    heart.style.animationDuration = duration + 's';
+    
+    // Daha az ve daha şeffaf
+    heart.style.opacity = Math.random() * 0.25 + 0.2; // 0.2 - 0.45 arası
+    
+    // Kalbin başlangıç pozisyonu ekranın alt yarısına yakın
+    heart.style.bottom = (Math.random() * 50 + 10) + 'px';
+    
+    document.body.appendChild(heart);
+    
+    setTimeout(() => heart.remove(), duration * 1000);
+}
+
+// Kalp üretme süresi artırıldı → daha az kalp
+setInterval(createHeart, 600); // her 0.6 saniye yeni kalp
+
+function createHeart() {
+    const heart = document.createElement('div');
+    heart.className = 'heart';
+    
+    // Kalplerin sol konumunu K+A yazısının üstünden uzak tut
+    const title = document.getElementById("loveText");
+    const titleRect = title.getBoundingClientRect();
+    let left;
+    do {
+        left = Math.random() * window.innerWidth;
+    } while(left > titleRect.left - 30 && left < titleRect.right + 30); 
+    heart.style.left = left + 'px';
+
+    // Yukarı çıkış süresi rasgele
+    heart.style.animationDuration = (4 + Math.random() * 3) + 's';
+    
+    // Daha şeffaf görünüm
+    heart.style.opacity = Math.random() * 0.4 + 0.4; // 0.4 - 0.8 arası
+    
+    document.body.appendChild(heart);
+    
+    setTimeout(() => heart.remove(), 6000);
+}
+
+// Kalp üretme süresini kısalt → daha fazla kalp
+setInterval(createHeart, 200); // her 0.2 saniye yeni kalp
+
+/* Yazı geçişi */
+const texts = ["S + T", "Sonsuza Dek"];
+let index = 0;
+const el = document.getElementById("loveText");
+
+setInterval(() => {
+    el.style.opacity = "0";
+    el.style.transform = "translateY(-8px)";
+    el.style.textShadow = "0 0 5px rgba(255,150,200,0.2)";
+    setTimeout(() => {
+        index = (index + 1) % texts.length;
+        el.textContent = texts[index];
+        el.style.opacity = "1";
+        el.style.transform = "translateY(0)";
+        el.style.textShadow = "0 0 25px rgba(255,150,200,0.8)";
+    },1800);
+},5000);
+
+/* 💖 Animasyonlu kalpler oluştur */
+function createHeart() {
+    const heart = document.createElement('div');
+    heart.className = 'heart';
+    heart.style.left = Math.random() * window.innerWidth + 'px';
+    heart.style.animationDuration = (4 + Math.random() * 3) + 's';
+    document.body.appendChild(heart);
+    setTimeout(() => {
+        heart.remove();
+    }, 6000);
+}
+
+setInterval(createHeart, 500); // her yarım saniye kalp üret
+</script>
+
+</body>
+</html>
